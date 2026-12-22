@@ -1,50 +1,115 @@
-<h1 align="center">Hi 👋, I'm Divyang Dheer</h1>
-<h3 align="center">A passionate React-Native and MERN Stack developer</h3>
+# Hi 👋, I'm Divyang Dheer
 
-<img align=“right” width=“400” src=“https://gifdb.com/images/high/man-coding-imagination-jdx1rumta8zi2763.gif”>
+### Software Engineer | React Native Developer | Full-Stack Developer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ddheer29&label=Profile%20views&color=0e75b6&style=flat" alt="ddheer29" /> </p>
+I build scalable mobile and web applications, explore new technologies and enjoy creating tools that make developers' lives easier.
 
-<p align="left"> <a href="https://twitter.com/d_dheer29" target="blank"><img src="https://img.shields.io/twitter/follow/d_dheer29?logo=twitter&style=for-the-badge" alt="d_dheer29" /></a> </p>
+- 💼 Working on **React Native and cross-platform mobile applications**
+- 🛠️ Building **DevPulse**, my own developer tool inspired by Reactotron and Flipper.
+- 🌱 Currently learning **Electron.js** and exploring desktop application development.
+- 💬 Ask me about **React Native, React.js, TypeScript, Node.js, Express.js and MongoDB**.
+- 👨‍💻 Portfolio: [devdheer.netlify.app](https://devdheer.netlify.app/)
+- 📫 Email: [divyangdheer11@gmail.com](mailto:divyangdheer11@gmail.com)
 
-- 🌱 I’m currently learning **React-Native**
+---
 
-- 👨‍💻 All of my projects are available at [https://divyangdheerportfolio.netlify.app/](https://divyangdheerportfolio.netlify.app/)
+### 🚀 Featured Project
 
-- 💬 Ask me about **React-Native and ReactJS**
+**[DevPulse ⚡](https://github.com/ddheer29/devpulse)**
 
-- 📫 How to reach me **divyangdheer11@gmail.com**
+A developer tool I'm building, inspired by Reactotron and Flipper, with the goal of making application debugging and development easier.
 
-<h3 align="left">Connect with me:</h3>
+[![GitHub Repo](https://img.shields.io/badge/GitHub-DevPulse-181717?style=for-the-badge&logo=github)](https://github.com/ddheer29/devpulse)
+
+---
+
+### 🌐 Connect With Me
+
 <p align="left">
-<a href="https://twitter.com/ddheer22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="d_dheer29" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/divyang-dheer-5731b51b3/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="divyang-dheer-5731b51b3/" height="30" width="40" /></a>
-<a href="https://instagram.com/ddheer46" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="d_dheer29" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ddheer29" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ombhai" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/divyangdheer11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="divyangdheer11" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/divyang-dheer-5731b51b3">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn"/>
+  </a>
+  <a href="https://devdheer.netlify.app/">
+    <img src="https://skillicons.dev/icons?i=vercel" height="35" alt="Portfolio"/>
+  </a>
+  <a href="https://twitter.com/d_dheer29">
+    <img src="https://skillicons.dev/icons?i=twitter" height="35" alt="Twitter"/>
+  </a>
+  <a href="https://instagram.com/ddheer46">
+    <img src="https://skillicons.dev/icons?i=instagram" height="35" alt="Instagram"/>
+  </a>
+  <a href="mailto:divyangdheer11@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="35" alt="Email"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ddheer29&show_icons=true&locale=en&layout=compact" alt="ddheer29" /></p>
+### 💻 Tech Stack & Tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ddheer29&show_icons=true&locale=en" alt="ddheer29" /></p>
+**Mobile Development**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ddheer29&" alt="ddheer29" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,redux" />
+</p>
 
+**Frontend Development**
 
-<!--
-**ddheer29/ddheer29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,bootstrap,tailwind" />
+</p>
 
-Here are some ideas to get you started:
+**Backend Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+**Desktop Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=electron" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ddheer29&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddheer29&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ddheer29&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+### ☕ Support My Work
+
+If you enjoy my projects or find my work useful, consider buying me a coffee!
+
+<p>
+  <a href="https://buymeacoffee.com/ddheer" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building, experimenting and learning something new every day. 🚀</i>
+</p>
